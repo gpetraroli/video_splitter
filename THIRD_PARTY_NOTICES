@@ -1,0 +1,37 @@
+MKVToolNix 104.0
+Copyright (c) Moritz Bunkus
+License: GNU General Public License version 2
+
+This application runs the official mkvmerge command-line tool without
+modifying it.
+
+tool/fetch_mkvmerge.sh downloads these files:
+
+- third_party/mkvtoolnix/MKVToolNix_GUI-104.0-x86_64.AppImage
+- third_party/mkvtoolnix/mkvtoolnix-104.0.tar.xz
+
+It extracts mkvmerge and the libraries shipped inside the AppImage.
+A Linux build copies that binary, those libraries, and the source
+tarball into the application bundle.
+
+Upstream: https://mkvtoolnix.download/
+Source: https://mkvtoolnix.download/sources/mkvtoolnix-104.0.tar.xz
+The GPL text is the COPYING file inside the source tarball.
+
+FFmpeg 7.0.2 static build
+Copyright (c) the FFmpeg developers
+License: GNU General Public License version 3
+
+This application uses ffmpeg only to copy streams into the original
+container. It does not re-encode them.
+
+tool/fetch_mkvmerge.sh downloads:
+
+- third_party/ffmpeg/ffmpeg-release-amd64-static.tar.xz
+  from https://johnvansickle.com/ffmpeg/
+- third_party/ffmpeg/ffmpeg-7.0.2.tar.xz
+  from https://ffmpeg.org/releases/ffmpeg-7.0.2.tar.xz
+
+A Linux build copies the ffmpeg binary and the source tarball into the
+application bundle. GPLv3.txt from the static build is copied next to
+the binary.
